@@ -1,6 +1,6 @@
 About Cook
 ----------
-Cook is one of my earliest D projects, started back in 2010. At the time, there were no much available build tools for D2, and writing makefiles for D projects was very inconvenient, especially when frequently switching between Linux and Windows. So I decided to write a simple one-file build script that could be run with rdmd. Eventually I added more features, and now Cook2 is a powerful build automation software that can be used as an alternative to DUB.
+Cook is one of my earliest D projects, started back in 2010. At the time, there were no much available build tools for D2, and writing makefiles for D projects was very inconvenient, especially when frequently switching between Linux and Windows. So I decided to write a simple one-file build script that could be run with rdmd. Eventually I added more features, and now it became a powerful build automation software that can be used as an alternative to DUB.
 
 Today there exist several building tools for D2, and new ones keep appearing. One of them, DUB, became a de-facto standard in D community. So why use Cook? 
 
