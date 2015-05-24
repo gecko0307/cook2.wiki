@@ -6,7 +6,7 @@ Today there exist several building tools for D2, and new ones keep appearing. On
 
 * Cook has low system requrements. It happily builds large projects on outdated machines with 512 MB RAM, which is nearly impossible with DUB.
 * Cook is originally oriented towards incremental build processing, thus being a robust solution for huge projects with hundreds of modules.
-* DUB requres configuring your project to fit its way of doing things. Cook can be adapted to fit any project without changing it.
+* DUB requires configuring your project to fit its way of doing things. Cook can be adapted to fit any project without changing it.
 * DUB uses centralized package registry to track dependencies, while Cook can directly use any Git repository as a dependency, including DUB-oriented ones. Furthermore, Cook can treat local directories as dependencies, which is useful if you are working on several interconnected projects on the same machine.
 * Cook supports cross-compilation of Windows programs under Linux using Wine.
 
