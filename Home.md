@@ -4,7 +4,7 @@ Cook is one of my earliest D projects, started back in 2010. At the time, there 
 
 Today there exist several building tools for D2, and new ones keep appearing. One of them, DUB, became a de-facto standard in D community. So why use Cook? 
 
-* Cook has low system requrements. It happily builds large projects on outdated machines with 512 MB RAM, which is nearly impossible with DUB.
+* Cook has low system requirements. It happily builds large projects on outdated machines with 512 MB RAM, which is nearly impossible with DUB.
 * Cook is originally oriented towards incremental build processing, thus being a robust solution for huge projects with hundreds of modules.
 * DUB requires configuring your project to fit its way of doing things. Cook can be adapted to fit any project without changing it.
 * DUB uses centralized package registry to track dependencies, while Cook can directly use any Git repository as a dependency, including DUB-oriented ones. Furthermore, Cook can treat local directories as dependencies, which is useful if you are working on several interconnected projects on the same machine.
